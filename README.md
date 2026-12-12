@@ -14,6 +14,15 @@ Upstream `lmms-eval`: https://github.com/EvolvingLMMs-Lab/lmms-eval
 The sections below retain the original `lmms-eval` project overview and usage
 context, followed by UniG2U-specific additions.
 
+## Erratum: TokenFlow-XL rows in arXiv v1
+
+In arXiv v1 ([2603.03241](https://arxiv.org/abs/2603.03241)), the `TokenFlow-XL(direct)` rows in the
+main results table, the selected Illusion/Spatial subtask table, and the appendix per-subtask
+tables (absolute scores and deltas) were copied by mistake from the `JavisGPT(direct)` rows.
+The corrected paper removes these rows, as in the ICLR 2027 submission. TokenFlow-XL's own
+results are those in the Prompt-Only intermediate generation table (Direct 29.15, GtA 24.50).
+We thank Xiaohongshu (小红书) user **error** for pointing out this issue.
+
 [![PyPI](https://img.shields.io/pypi/v/lmms-eval)](https://pypi.org/project/lmms-eval)
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/lmms-eval)
 [![GitHub contributors](https://img.shields.io/github/contributors/EvolvingLMMs-Lab/lmms-eval)](https://github.com/EvolvingLMMs-Lab/lmms-eval/graphs/contributors)
@@ -390,6 +399,8 @@ For more details on the one-shot scripts, task lists, and output layout, see
 Please refer to our [documentation](docs/README.md).
 
 ## Acknowledgement
+
+We thank Xiaohongshu (小红书) user **error** for finding the duplicated TokenFlow-XL rows in arXiv v1 of the UniG2U paper.
 
 lmms_eval is a fork of [lm-eval-harness](https://github.com/EleutherAI/lm-evaluation-harness). We recommend you to read through the [docs of lm-eval-harness](https://github.com/EleutherAI/lm-evaluation-harness/tree/main/docs) for relevant information. 
 
